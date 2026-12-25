@@ -1,4 +1,4 @@
-module cloud-platform-aws/app
+module go-job-queue/app
 
 go 1.27.5
 

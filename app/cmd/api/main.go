@@ -1,11 +1,11 @@
 package main
 
 import (
-	"cloud-platform-aws/app/internal/common"
-	"cloud-platform-aws/app/internal/config"
-	"cloud-platform-aws/app/internal/db"
-	"cloud-platform-aws/app/internal/health"
-	"cloud-platform-aws/app/internal/jobs"
+	"go-job-queue/app/internal/common"
+	"go-job-queue/app/internal/config"
+	"go-job-queue/app/internal/db"
+	"go-job-queue/app/internal/health"
+	"go-job-queue/app/internal/jobs"
 	"context"
 	"errors"
 	"log/slog"
@@ -23,7 +23,7 @@ import (
 func newHandler(cfg config.Config, pinger health.Pinger, store jobs.Queue, logger *slog.Logger) http.Handler {
 	router := chi.NewMux()
 
-	humaCfg := huma.DefaultConfig("Cloud Platform API", "1.0.0")
+	humaCfg := huma.DefaultConfig("Go Job Queue API", "1.0.0")
 	humaCfg.Info.Description = "Job queue API backed by PostgreSQL"
 	humaCfg.DocsRenderer = huma.DocsRendererSwaggerUI
 	humaCfg.CreateHooks = nil // disable $schema

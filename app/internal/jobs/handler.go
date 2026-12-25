@@ -4,7 +4,7 @@ import (
 	"context"
 	"net/http"
 
-	"cloud-platform-aws/app/internal/common"
+	"go-job-queue/app/internal/common"
 
 	"github.com/danielgtaylor/huma/v2"
 )
