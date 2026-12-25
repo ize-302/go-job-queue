@@ -1,0 +1,6 @@
+.env
+*.crt
+*.key
+app/bin/
+infra/**/.terraform/
+infra/**/*.tfstate*
