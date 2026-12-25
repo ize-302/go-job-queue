@@ -1,4 +1,4 @@
-# cloud-platform-aws
+# go-job-queue
 
 Production-style Go job-queue API packaged in a non-root distroless docker Docker container fronted by an Nginx reverse proxy and backed by PostgreSQL.
 
